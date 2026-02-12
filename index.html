@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkitium - Unai Gaspar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">INKITIUM</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#gallery">Piezas</a></li>
+                <li><a href="curso.html">Curso</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Lo difícil es <span class="gold-text">Empezar</span></h1>
+                <p>El tatuaje es un arte, no una moda.</p>
+                <div class="cta-group">
+                    <a href="#contact" class="btn btn-primary">Reserva tu Cita</a>
+                    <a href="#gallery" class="btn btn-outline">Ver Trabajos</a>
+                </div>
+            </div>
+
+            <!-- Optional: Scroll down indicator -->
+            <a href="#gallery" class="scroll-down">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">algunas de mis <span class="gold-text">Piezas</span></h2>
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="realismo">Realismo</button>
+                    <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="realismo">
+                        <img src="imagenes/tattooangels.png" alt="Diseño de tatuaje Tattoo Angels"
+                            onerror="this.src='https://placehold.co/400x400/1a1a1a/d4af37?text=Angels'">
+                        <div class="overlay">
+                            <h3>Realismo</h3>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="realismo">
+                        <img src="imagenes/tattorealismo.jpeg" alt="Diseño de tatuaje Realismo"
+                            onerror="this.src='https://placehold.co/400x400/1a1a1a/d4af37?text=Realismo'">
+                        <div class="overlay">
+                            <h3>Realismo</h3>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="blackwork">
+                        <img src="imagenes/majinbu.jpeg" alt="Diseño de tatuaje Majin Buu"
+                            onerror="this.src='https://placehold.co/400x400/1a1a1a/d4af37?text=Majin+Buu'">
+                        <div class="overlay">
+                            <h3>Blackwork</h3>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="blackwork">
+                        <img src="imagenes/mujerdiabla.jpeg" alt="Diseño de tatuaje Mujer Diabla"
+                            onerror="this.src='https://placehold.co/400x400/1a1a1a/d4af37?text=Mujer+Diabla'">
+                        <div class="overlay">
+                            <h3>Blackwork</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="section-padding reviews-section">
+            <div class="container">
+                <h2 class="section-title">Lo que dicen <span class="gold-text">nuestros clientes</span></h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "Un asesoramiento increible, el trato es muy bueno y el resultado es mejor de lo que
+                            esperaba.
+                            recomiendo tatuarse con el sin ningun tipo de duda"
+                        </p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Marc Sisteré</h4>
+                                <p>Cliente desde 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "Ambiente profesional y limpio. El artista se tomó el tiempo para entender
+                            exactamente lo que quería. Totalmente recomendado."
+                        </p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Carlos Ruiz</h4>
+                                <p>Cliente desde 2022</p>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            "La mejor experiencia que he tenido haciéndome un tatuaje.
+                            Técnica impecable y un resultado que supera todas las expectativas."
+                        </p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div class="reviewer-info">
+                                <h4>Laura Martínez</h4>
+                                <p>Cliente desde 2024</p>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <form class="contact-form" action="https://formspree.io/f/xzdrvqvw" method="POST">
+                        <h2 class="form-title">Pide tu cita</h2>
+                        <!-- Campos ocultos para configurar Formspree -->
+                        <input type="hidden" name="_redirect" value="https://inkitium.netlify.app/gracias.html">
+                        <input type="hidden" name="_subject" value="Inkitium form">
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Nombre" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="tel" name="phone" placeholder="Teléfono" required>
+                            <span class="error-message" id="phone-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <!-- <i class="fa-solid fa-location-dot"></i>
+                    <p>Calle Falsa 123, Madrid</p> -->
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <p><del>+34 600 000 000</del></p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <p>unaipaslfat69@gmail.com</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-brands fa-instagram"></i>
+                            <p><a href="https://www.instagram.com/unaigaspar/" target="_blank">@unaigaspar</a></p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-brands fa-tiktok"></i>
+                            <p><a href="https://www.tiktok.com/@unaigaspar" target="_blank">@unaigaspar</a></p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-brands fa-youtube"></i>
+                            <p><a href="https://www.youtube.com/@Unaigaspartattooer" target="_blank">@unai.gaspar</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Inkitium. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/unaigaspar/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@unaigaspar"><i class="fa-brands fa-tiktok"></i></a>
+                <!-- <a href="#"><i class="fa-brands fa-whatsapp"></i></a> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
